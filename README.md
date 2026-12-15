@@ -1,10 +1,10 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="AI engineer and data scientist. I take an idea from the math to an app people can use."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="AI Engineer and Data Scientist. I take an idea from the math to an app people can use."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/separator-dark.svg"><img src="assets/separator-light.svg" width="100%" alt=""></picture>
 
 ## About
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="I'm Ali, an AI engineer and data scientist. I build AI tools and data apps from the first model to the deployed product, and I send fixes to the open-source libraries I use. Now: Building AI agents and tools. SkillSelect: the right skill for each request. Simple Meridian: marketing mix modeling anyone can run."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="I'm Ali, an AI engineer and data scientist. I build AI tools and data apps from the first model to the deployed product. Now: Building AI agents and tools. SkillSelect: the right skill for each request. Simple Meridian: marketing mix modeling anyone can run."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/separator-dark.svg"><img src="assets/separator-light.svg" width="100%" alt=""></picture>
 
