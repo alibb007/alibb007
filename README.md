@@ -10,8 +10,8 @@
 
 ## Selected work
 
-<a href="https://github.com/alibb007/skillselect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-skillselect-dark.svg"><img src="assets/work-skillselect-light.svg" width="100%" alt="SkillSelect. Problem: You install many skills and the assistant uses one. Built: A plugin that scores every installed skill against the request. Proof: On 24 sealed requests, 15 of the 16 skills it suggested did the job."></picture></a>
-<a href="https://github.com/alibb007/Simple-Meridian"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-simple-meridian-dark.svg"><img src="assets/work-simple-meridian-light.svg" width="100%" alt="Simple Meridian. Problem: Running a marketing mix model takes code. Built: An app with three steps: upload, insights, optimization. Proof: On the sample data, its lift test found $2.53 per $1 against a hidden true $2.50."></picture></a>
+<a href="https://github.com/alibb007/skillselect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-skillselect-48e7ab85-dark.svg"><img src="assets/work-skillselect-48e7ab85-light.svg" width="100%" alt="SkillSelect. Problem: You install many skills and the assistant uses one. Built: A plugin that scores every installed skill against the request. Proof: On 24 sealed requests, 15 of the 16 skills it suggested did the job."></picture></a>
+<a href="https://github.com/alibb007/Simple-Meridian"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-simple-meridian-0373e559-dark.svg"><img src="assets/work-simple-meridian-0373e559-light.svg" width="100%" alt="Simple Meridian. Problem: Google's marketing mix model needs a notebook and Python code. Built: An app that runs it with buttons: upload a file, see what each ad channel returned, plan the budget. Proof: 5 clicks took the sample data to a budget plan in under 2 minutes, with no code."></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stars-dark.svg"><img src="assets/stars-light.svg" width="100%" alt=""></picture>
 
@@ -29,7 +29,7 @@
 
 ## Activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-8c28bd94-dark.svg"><img src="assets/activity-8c28bd94-light.svg" width="100%" alt="My GitHub contribution squares for the past year."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-94a15a66-dark.svg"><img src="assets/activity-94a15a66-light.svg" width="100%" alt="My GitHub contribution squares for the past year."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stars-dark.svg"><img src="assets/stars-light.svg" width="100%" alt=""></picture>
 
