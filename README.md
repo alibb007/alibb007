@@ -4,7 +4,7 @@
 
 ## About
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="I'm Ali, an AI engineer and data scientist. I build AI tools and data apps from the first model to the deployed product. Now: Building AI agents and tools. SkillSelect: the right skill for each request. Simple Meridian: marketing mix modeling anyone can run."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-06b6a369-dark.svg"><img src="assets/about-06b6a369-light.svg" width="100%" alt="I'm Ali, an AI engineer and data scientist. I build AI tools and data apps from the first model to the deployed product. Now: Building useful tools and solving problems. SkillSelect: the right skill for each request. Simple Meridian: marketing mix modeling anyone can run."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stars-dark.svg"><img src="assets/stars-light.svg" width="100%" alt=""></picture>
 
