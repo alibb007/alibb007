@@ -10,7 +10,7 @@
 
 ## Selected work
 
-<a href="https://alibb007.github.io/seattle-snow-route/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-snow-route-e28f512a-dark.svg"><img src="assets/work-snow-route-e28f512a-light.svg" width="100%" alt="Seattle Snow Route. Problem: When it snows in Seattle, it's hard to know how steep your route is. Built: A free map of the hills, the snow and the live cameras on your way. Proof: From Queen Anne to West Seattle, it found a way around a 15% hill for 2 more minutes."></picture></a>
+<a href="https://alibb007.github.io/seattle-snow-route/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-snow-route-2dd57798-dark.svg"><img src="assets/work-snow-route-2dd57798-light.svg" width="100%" alt="Seattle Snow Route. Problem: When it snows, people can't tell how slippery their route is. Built: A free map that rates how slippery your route is, with the hills, snow, past ice crashes and live cameras on it. Proof: It helps you avoid 15% hills, where the ice crash rate has been 4.1 times that of flat streets."></picture></a>
 <a href="https://github.com/alibb007/skillselect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-skillselect-48e7ab85-dark.svg"><img src="assets/work-skillselect-48e7ab85-light.svg" width="100%" alt="SkillSelect. Problem: You install many skills and the assistant uses one. Built: A plugin that scores every installed skill against the request. Proof: On 24 sealed requests, 15 of the 16 skills it suggested did the job."></picture></a>
 <a href="https://github.com/alibb007/Simple-Meridian"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-simple-meridian-0373e559-dark.svg"><img src="assets/work-simple-meridian-0373e559-light.svg" width="100%" alt="Simple Meridian. Problem: Google's marketing mix model needs a notebook and Python code. Built: An app that runs it with buttons: upload a file, see what each ad channel returned, plan the budget. Proof: 5 clicks took the sample data to a budget plan in under 2 minutes, with no code."></picture></a>
 
@@ -30,7 +30,7 @@
 
 ## Activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-77a80279-dark.svg"><img src="assets/activity-77a80279-light.svg" width="100%" alt="My GitHub contribution squares for the past year."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-95cffb6b-dark.svg"><img src="assets/activity-95cffb6b-light.svg" width="100%" alt="My GitHub contribution squares for the past year."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stars-dark.svg"><img src="assets/stars-light.svg" width="100%" alt=""></picture>
 
