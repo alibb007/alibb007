@@ -30,7 +30,7 @@
 
 ## Activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-969772a5-dark.svg"><img src="assets/activity-969772a5-light.svg" width="100%" alt="My GitHub contribution squares for the past year."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-40a0fccd-dark.svg"><img src="assets/activity-40a0fccd-light.svg" width="100%" alt="My GitHub contribution squares for the past year."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stars-dark.svg"><img src="assets/stars-light.svg" width="100%" alt=""></picture>
 
